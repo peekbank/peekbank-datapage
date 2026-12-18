@@ -110,3 +110,12 @@ database release you used, e.g. "Peekbank 2026.1"):
 
 To contribute a dataset, contact
 [peekbank-dev@lists.stanford.edu](mailto:peekbank-dev@lists.stanford.edu).
+
+## License
+
+Unless otherwise stated, Peekbank and its datasets are licensed under a
+[Creative Commons Attribution 4.0 International License (CC BY
+4.0)](https://creativecommons.org/licenses/by/4.0/): you are free to use,
+share, and adapt the data as long as you give credit (see
+[Citation](#citation)). Dataset-specific exceptions, where they exist, are
+noted with the dataset.
